@@ -17,11 +17,11 @@ export default function Hero() {
         initial="hidden"
         animate="show"
       >
-        <motion.p variants={blurUp} className="script ov-script">Save the Date</motion.p>
+        <motion.p variants={blurUp} className="script ov-script">शुभविवाह</motion.p>
         <motion.h1 variants={blurUp} className="ov-name">{invite.groom}</motion.h1>
         <motion.p variants={blurUp} className="script ov-and">{invite.connector}</motion.p>
         <motion.h1 variants={blurUp} className="ov-name">{invite.bride}</motion.h1>
-        <motion.p variants={blurUp} className="caps ov-sub">are getting married</motion.p>
+        <motion.p variants={blurUp} className="caps ov-sub">यांच्या रेशीमगाठी जुळत आहेत</motion.p>
 
         <motion.div variants={blurUp} className="ov-date">
           <span>{date.month}</span>

@@ -14,11 +14,9 @@ export default function Welcome() {
         whileInView="show"
         viewport={inViewOnce}
       >
-        <motion.p variants={blurUp} className="script ov-script">Welcome</motion.p>
+        <motion.p variants={blurUp} className="script ov-script">सुस्वागतम्</motion.p>
         <motion.h2 variants={blurUp} className="caps ov-welcome-head">
-          Dear Friends
-          <br />
-          &amp; Family,
+          प्रिय आप्तेष्ट व मित्रपरिवार,
         </motion.h2>
         <motion.p variants={blurUp} className="ov-welcome-body">
           {invite.welcome}

@@ -69,15 +69,15 @@ export default function Countdown() {
       viewport={{ once: true, amount: 0.5 }}
       transition={{ duration: 0.9 }}
     >
-      <p className="script cd-heading">Counting down to our big day</p>
+      <p className="script cd-heading">आमच्या शुभदिनाला उरले फक्त…</p>
       <div className="cd-grid">
-        <Unit value={left?.days ?? null} label="Days" />
+        <Unit value={left?.days ?? null} label="दिवस" />
         <span className="cd-sep">:</span>
-        <Unit value={left?.hours ?? null} label="Hours" />
+        <Unit value={left?.hours ?? null} label="तास" />
         <span className="cd-sep">:</span>
-        <Unit value={left?.minutes ?? null} label="Mins" />
+        <Unit value={left?.minutes ?? null} label="मिनिटे" />
         <span className="cd-sep">:</span>
-        <Unit value={left?.seconds ?? null} label="Secs" />
+        <Unit value={left?.seconds ?? null} label="सेकंद" />
       </div>
     </motion.div>
   );

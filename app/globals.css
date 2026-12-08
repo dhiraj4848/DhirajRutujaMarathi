@@ -60,9 +60,9 @@ img { display: block; max-width: 100%; }
 /* A section that shrinks to its content instead of filling the viewport. */
 .section-auto { min-height: auto; padding-top: 56px; padding-bottom: 56px; }
 
-.script { font-family: var(--font-script), cursive; font-weight: 400; }
+.script { font-family: var(--font-script), cursive; font-weight: 600; }
 .monogram { font-family: var(--font-monogram), cursive; font-weight: 400; }
-.caps { font-family: var(--font-caps), serif; letter-spacing: 0.14em; text-transform: uppercase; }
+.caps { font-family: var(--font-caps), serif; letter-spacing: 0.02em; }
 
 .btn {
   display: inline-flex;
@@ -95,7 +95,7 @@ img { display: block; max-width: 100%; }
 .hero-overlay {
   position: absolute;
   left: 50%;
-  top: 42%;
+  top: 48%;
   transform: translateX(-50%);
   width: 90%;
   text-align: center;
@@ -110,16 +110,19 @@ img { display: block; max-width: 100%; }
 }
 .welcome-overlay .ov-script { font-size: clamp(32px, 9.5vw, 56px); }
 
-.ov-script { font-size: clamp(24px, 6.4vw, 40px); color: var(--red); line-height: 1; }
+.ov-script { font-size: clamp(24px, 6.4vw, 40px); color: var(--red); line-height: 1; margin-bottom: 6px; }
+/* Calligraphic Marathi display face for the bride & groom's names. */
 .ov-name {
-  font-family: var(--font-caps), serif;
-  font-size: clamp(32px, 9vw, 58px);
-  line-height: 1.02;
-  letter-spacing: 0.06em;
+  font-family: var(--font-script), cursive;
+  font-weight: 800;
+  font-size: clamp(36px, 10vw, 62px);
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  margin-top: 8px;
   color: var(--ink);
 }
 .ov-and { font-size: clamp(18px, 5vw, 28px); color: var(--red); margin: 2px 0; }
-.ov-sub { font-size: clamp(11px, 3vw, 15px); letter-spacing: 0.22em; color: var(--ink-soft); margin-top: 10px; }
+.ov-sub { font-size: clamp(11px, 3vw, 15px); letter-spacing: 0.02em; color: var(--ink-soft); margin-top: 10px; }
 .ov-date {
   display: flex;
   align-items: center;
@@ -131,7 +134,7 @@ img { display: block; max-width: 100%; }
   margin-top: 16px;
 }
 .ov-date .d { font-size: clamp(26px, 7vw, 40px); padding: 0 12px; border-left: 1px solid var(--red); border-right: 1px solid var(--red); }
-.ov-day { font-size: clamp(12px, 3.4vw, 16px); letter-spacing: 0.28em; color: var(--ink); margin-top: 10px; }
+.ov-day { font-size: clamp(12px, 3.4vw, 16px); letter-spacing: 0.03em; color: var(--ink); margin-top: 10px; }
 
 .ov-welcome-head { font-size: clamp(26px, 8vw, 42px); font-weight: 400; line-height: 1.18; color: var(--ink); margin-top: 8px; }
 .ov-welcome-body { margin-top: 18px; color: var(--ink-soft); font-size: clamp(16px, 4.6vw, 24px); line-height: 1.55; }
@@ -163,7 +166,7 @@ img { display: block; max-width: 100%; }
 .hero-name { font-family: var(--font-caps), serif; font-size: clamp(40px, 10vw, 64px); line-height: 1.05; letter-spacing: 0.06em; }
 .hero-date { display: flex; align-items: center; gap: 14px; font-family: var(--font-caps), serif; font-size: 18px; }
 .hero-date .day { font-size: 34px; padding: 0 14px; border-left: 1px solid var(--gold); border-right: 1px solid var(--gold); }
-.small { font-size: 14px; letter-spacing: 0.16em; color: var(--ink-soft); }
+.small { font-size: 14px; letter-spacing: 0.02em; color: var(--ink-soft); }
 
 /* ---------- Moments ---------- */
 .moments-stage { position: sticky; top: 0; height: 100svh; display: flex; flex-direction: column; align-items: center; padding-top: 56px; overflow: hidden; background-size: cover; background-position: center; background-repeat: no-repeat; }
@@ -249,7 +252,7 @@ img { display: block; max-width: 100%; }
 .htl-item { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; padding: 0 4px; }
 .htl-dot { width: 13px; height: 13px; border-radius: 50%; background: var(--cream); border: 2px solid var(--gold); margin-bottom: 10px; z-index: 1; }
 .htl-time { display: inline-block; padding: 2px 7px; border-radius: 999px; background: var(--ink); color: #fff; font-size: 10px; letter-spacing: 0.03em; line-height: 1.5; }
-.htl-title { font-family: var(--font-caps), serif; font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--red); margin-top: 6px; }
+.htl-title { font-family: var(--font-caps), serif; font-size: 12px; letter-spacing: 0.02em; color: var(--red); margin-top: 6px; }
 .htl-note { font-size: 11px; color: var(--ink-soft); margin-top: 2px; }
 
 .countdown-overlay { width: 100%; text-align: center; text-shadow: 0 1px 8px rgba(253, 247, 234, 0.95), 0 0 2px rgba(253, 247, 234, 0.95); }
@@ -260,7 +263,7 @@ img { display: block; max-width: 100%; }
 .cd-unit { display: flex; flex-direction: column; align-items: center; min-width: 56px; }
 .cd-digits { display: flex; font-family: var(--font-caps), serif; font-size: 34px; height: 1.2em; line-height: 1.2em; overflow: hidden; }
 .cd-digit { display: inline-block; width: 0.7em; text-align: center; }
-.cd-label { font-size: 11px; letter-spacing: 0.18em; color: var(--ink-soft); text-transform: uppercase; }
+.cd-label { font-size: 11px; letter-spacing: 0.02em; color: var(--ink-soft); }
 .cd-sep { font-size: 28px; color: var(--gold); line-height: 1.4; }
 
 .footer { min-height: auto; padding: 48px 24px 64px; background: #fffaf0; }

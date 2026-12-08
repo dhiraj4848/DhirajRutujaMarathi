@@ -46,7 +46,7 @@ export default function Moments() {
     // Height gives each extra photo about 80vh of scroll while the stage stays pinned.
     <section ref={ref} style={{ position: "relative", height: `${100 + (n - 1) * 80}svh` }}>
       <div className="moments-stage" style={{ backgroundImage: "url('/asset/our%20movment.png')" }}>
-        <SectionHeading script="Celebrating the Moments" title="Our Moments" />
+        <SectionHeading script="आठवणींच्या पानांतून" title="आमचे सुंदर क्षण" />
         <motion.div
           className="polaroid-area"
           initial={{ opacity: 0, y: 160, rotate: -8 }}

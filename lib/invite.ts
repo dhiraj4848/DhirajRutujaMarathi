@@ -11,14 +11,14 @@ export type Person = {
 
 export const invite = {
   // Top invocation line on the card.
-  invocation: "॥ Shri Ganeshay Namah ॥",
+  invocation: "॥ श्री गणेशाय नमः ॥",
   // Monogram shown in the loader splash and hero.
   monogram: "DR",
 
   // Short names (used across hero, loader, footer, page title).
-  groom: "Dhiraj",
-  bride: "Rutuja",
-  connector: "and",
+  groom: "धिरज",
+  bride: "ऋतुजा",
+  connector: "आणि",
 
   // Formal invitation line from the card.
   blessing:
@@ -26,39 +26,39 @@ export const invite = {
 
   // Full family details for the invitation section.
   groomDetails: {
-    honorific: "Mr.",
-    name: "Dhiraj",
+    honorific: "चि.",
+    name: "धिरज",
     lineage: [
-      "Grandson of Late Kisan Laxman Pawar and",
-      "eldest son of Shri. Somnath Kisan Pawar",
+      "कै. किसन लक्ष्मण पवार यांचे नातू व",
+      "श्री. सोमनाथ किसन पवार यांचे ज्येष्ठ चिरंजीव",
     ],
-    place: "Vedapur (Manjarwadi), Tal. Khatav, Dist. Satara",
+    place: "मु. वेदापूर (मांजरवाडी), ता. खटाव, जि. सातारा",
   } as Person,
 
   brideDetails: {
-    honorific: "Ms.",
-    name: "Rutuja",
+    honorific: "चि. सौ. कां.",
+    name: "ऋतुजा",
     lineage: [
-      "Granddaughter of Late Janardan Baburao Bodhe (Inamdar) and",
-      "daughter of Shri. Tukaram Janardan Bodhe (Inamdar)",
+      "कै. जनार्दन बाबुराव बोधे (इनामदार) यांची नात व",
+      "श्री. तुकाराम जनार्दन बोधे (इनामदार) यांची कन्या",
     ],
-    place: "Dughi, Tal. Koregaon, Dist. Satara",
+    place: "मु. दुघी, ता. कोरेगाव, जि. सातारा",
   } as Person,
 
   // Wedding start, with timezone offset: drives the countdown.
   dateISO: "2027-01-02T14:25:00+05:30",
-  date: { month: "JAN", day: "2", year: "2027", weekday: "Saturday" },
+  date: { month: "जानेवारी", day: "२", year: "२०२७", weekday: "शनिवार" },
   dateLong: "Saturday, 2nd January 2027",
   time: "2:25 PM",
 
   // Welcome message shown over page 2. The tail renders on its own last line.
   welcome:
-    "Your presence is a cherished part of our celebration. Join us as we gather with love, laughter and blessings to celebrate",
-  welcomeTail: "the beginning of our beautiful journey.",
+    "आपली उपस्थिती हीच आमच्या आनंदाची खरी शोभा आहे. प्रेम, हास्य आणि आशीर्वादांची उधळण करत आमच्यासोबत साजरा करा —",
+  welcomeTail: "आमच्या सहजीवनाच्या सुंदर प्रवासाचा शुभारंभ.",
 
   venue: {
-    name: "Radheshyam Mangal Karyalay",
-    address: ["Koregaon", "Dist. Satara", "Maharashtra"],
+    name: "राधेश्याम मंगल कार्यालय",
+    address: ["कोरेगाव", "जि. सातारा", "महाराष्ट्र"],
     mapsUrl: "https://maps.google.com/?q=Radheshyam+Mangal+Karyalay+Koregaon+Satara",
     // Scan-for-directions QR shown on the venue page.
     qrImage: "/asset/LocationQr.jpeg" as string | null,
@@ -66,21 +66,21 @@ export const invite = {
 
   // Put your photos in /public/photos. A soft placeholder shows until they exist.
   moments: [
-    { src: "/photos/1.jpg", caption: "Where it all began" },
-    { src: "/photos/2.jpg", caption: "Two hearts, one story" },
-    { src: "/photos/3.jpg", caption: "Forever starts here" },
-    { src: "/photos/4.jpg", caption: "Together, always" },
-    { src: "/photos/5.jpeg", caption: "Our favourite moment" },
+    { src: "/photos/1.jpg", caption: "इथूनच सुरू झाली आमची गोष्ट" },
+    { src: "/photos/2.jpg", caption: "दोन मनं, एक कहाणी" },
+    { src: "/photos/3.jpg", caption: "इथून सुरू होतो आयुष्यभराचा प्रवास" },
+    { src: "/photos/4.jpg", caption: "साथ तुझी-माझी, आयुष्यभराची" },
+    { src: "/photos/5.jpeg", caption: "मनाच्या कप्प्यात जपलेला क्षण" },
   ] as Moment[],
 
   // The three functions from the card, in chronological order.
   schedule: [
-    { time: "Jan 2 · 8:30 AM", title: "Engagement", note: "Wedding hall" },
-    { time: "Jan 2 · 11:20 AM", title: "Haldi", note: "Wedding hall" },
-    { time: "Jan 2 · 2:25 PM", title: "Wedding", note: "Radheshyam Mangal Karyalay" },
+    { time: "२ जानेवारी · सकाळी ८:३० वा.", title: "साखरपुडा", note: "मंगल कार्यालय" },
+    { time: "२ जानेवारी · सकाळी ११:२० वा.", title: "हळद", note: "मंगल कार्यालय" },
+    { time: "२ जानेवारी · शुभमुहूर्त दुपारी २ वा. २५ मि.", title: "शुभविवाह", note: "राधेश्याम मंगल कार्यालय" },
   ] as ScheduleItem[],
 
   // Closing lines from the card.
-  closing: "Your presence and blessings will make the occasion complete.",
-  family: "The Pawar Family",
+  closing: "सहकुटुंब, सहपरिवार उपस्थित राहून वधू-वरांना शुभाशीर्वाद द्यावेत, ही नम्र विनंती.",
+  family: "समस्त पवार परिवार",
 };

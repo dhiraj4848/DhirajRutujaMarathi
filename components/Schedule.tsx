@@ -9,7 +9,7 @@ import SectionHeading from "./SectionHeading";
 export default function ScheduleTimeline() {
   return (
     <div className="cele-timeline-wrap">
-      <SectionHeading script="Join us for the" title="Celebrations" />
+      <SectionHeading script="मंगल सोहळ्याचे" title="कार्यक्रम" />
 
       <motion.div
         className="htimeline"

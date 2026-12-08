@@ -16,7 +16,7 @@ export default function Venue() {
         whileInView="show"
         viewport={inViewOnce}
       >
-        <motion.p variants={blurUp} className="script ov-script">Our Venue</motion.p>
+        <motion.p variants={blurUp} className="script ov-script">विवाहस्थळ</motion.p>
         <motion.h2 variants={blurUp} className="caps venue-name">{venue.name}</motion.h2>
         <motion.p variants={blurUp} className="small venue-addr">{venue.address.join(", ")}</motion.p>
 
@@ -28,7 +28,7 @@ export default function Venue() {
             variants={blurUp}
           />
         )}
-        <motion.p variants={blurUp} className="small venue-qr-cap">Scan for directions</motion.p>
+        <motion.p variants={blurUp} className="small venue-qr-cap">पत्ता शोधण्यासाठी QR स्कॅन करा</motion.p>
 
         <motion.div variants={blurUp} style={{ marginTop: 14 }}>
           <motion.a
@@ -39,7 +39,7 @@ export default function Venue() {
             whileHover={{ y: -3, boxShadow: "0 10px 22px rgba(120,90,50,.25)" }}
             whileTap={{ scale: 0.96 }}
           >
-            ⌖ Get Directions
+            ⌖ नकाशावर मार्ग पहा
           </motion.a>
         </motion.div>
       </motion.div>
